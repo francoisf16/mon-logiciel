@@ -1,0 +1,16 @@
+CONTRAT DE LICENCE UTILISATEUR FINAL (CLUF) - DOCSYNC PRO RC2
+
+1. ACCEPTATION DES TERMES
+En installant ou en utilisant DocSync Pro, vous acceptez d'être lié par les termes de ce contrat.
+
+2. OCTROI DE LICENCE
+Nous vous accordons une licence limitée, non exclusive et non transférable pour utiliser DocSync Pro conformément aux présentes conditions.
+
+3. PROPRIÉTÉ INTELLECTUELLE
+DocSync Pro reste la propriété exclusive de son auteur. Tous droits réservés.
+
+4. LIMITATION DE RESPONSABILITÉ
+Le logiciel est fourni en version RC2, ce n'est pas une version définitive et peu comporter des bugs. Nous ne garantissons pas une utilisation sans erreur ni une adéquation à des besoins spécifiques. En aucun cas nous ne serons responsables de dommages indirects résultant de l'utilisation du logiciel.
+
+5. MISES À JOUR
+Ce logiciel peut faire l'objet de mises à jour périodiques pour améliorer la sécurité et les fonctionnalités avant le déploiement de la version finale.
